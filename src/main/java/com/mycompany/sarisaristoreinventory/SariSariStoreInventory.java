@@ -28,9 +28,6 @@ public class SariSariStoreInventory {
     Scanner sc = new Scanner(System.in);
         ArrayList<Product> list = new ArrayList<>();
 
-        list.add(new Product("Coke", 15.00, 10));
-        list.add(new Product("Skyflakes", 8.00, 3));
-
         while (true) {
             System.out.println("\n1.Add  \n2.Search  \n3.Restock  \n4.Sell  \n5.View  \n6.Exit");
             System.out.print("Choose number: ");
