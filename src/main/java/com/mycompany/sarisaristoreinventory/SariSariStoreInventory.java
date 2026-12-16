@@ -61,7 +61,33 @@ public class SariSariStoreInventory {
                 }
             }
 
+  if (choice == 2) {
+                System.out.print("Search Product: ");
+                String key = sc.nextLine();
+                for (Product p : list) {
+                    if (p.name.equalsIgnoreCase(key)) {
+                        System.out.println(p.name + " | P" + p.price + " | Stock: " + p.stock);
+                    }
+                }
+            }
 
+            if (choice == 3) {
+                System.out.print("restock: ");
+                String key = sc.nextLine();
+                for (Product p : list) {
+                    if (p.name.equalsIgnoreCase(key)) {
+                        System.out.print("How many?: ");
+                        int add = sc.nextInt();
+                        p.stock = p.stock + add;
+                        System.out.println("New stock: " + p.stock);
+                    }
+                }
+            }
+
+
+
+
+            
             
         } 
     }
