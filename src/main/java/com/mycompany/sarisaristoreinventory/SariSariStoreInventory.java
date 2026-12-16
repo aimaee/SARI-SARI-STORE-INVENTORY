@@ -29,7 +29,7 @@ public class SariSariStoreInventory {
         ArrayList<Product> list = new ArrayList<>();
 
         while (true) {
-            System.out.println("\n1.Add  \n2.Search  \n3.Restock  \n4.Sell  \n5.View  \n6.Exit");
+            System.out.println("\n1.Add Product  \n2.Search Product \n3.Restock Product  \n4.Sell Product  \n5.View  Product \n6.Exit");
             System.out.print("Choose number: ");
             int choice = sc.nextInt();
             sc.nextLine();
@@ -69,7 +69,7 @@ public class SariSariStoreInventory {
             }
 
             if (choice == 3) {
-                System.out.print("restock: ");
+                System.out.print("Restock Product: ");
                 String key = sc.nextLine();
                 for (Product p : list) {
                     if (p.name.equalsIgnoreCase(key)) {
@@ -82,7 +82,7 @@ public class SariSariStoreInventory {
             }
 
             if (choice == 4) {
-                System.out.print("Sell: ");
+                System.out.print("Sell Product: ");
                 String key = sc.nextLine();
                 for (Product p : list) {
                     if (p.name.equalsIgnoreCase(key)) {
@@ -102,7 +102,7 @@ public class SariSariStoreInventory {
                 for (Product p : list) {
                     System.out.println(p.name + " | P" + p.price + " | Stock: " + p.stock);
                     if (p.stock <= 5) {
-                        System.out.println("  -> LOW STOCK! Nedd restock!");
+                        System.out.println("  -> LOW STOCK! Need restock!");
                     }
                 }
 
