@@ -31,6 +31,38 @@ public class SariSariStoreInventory {
         list.add(new Product("Coke", 15.00, 10));
         list.add(new Product("Skyflakes", 8.00, 3));
 
-        
+        while (true) {
+            System.out.println("\n1.Add  \n2.Search  \n3.Restock  \n4.Sell  \n5.View  \n6.Exit");
+            System.out.print("Choose number: ");
+            int choice = sc.nextInt();
+            sc.nextLine();
+
+            if (choice == 6) {
+                break;
+            }
+
+            if (choice == 1) {
+                System.out.print("Name: ");
+                String name = sc.nextLine();
+                System.out.print("Price: ");
+                double price = sc.nextDouble();
+                System.out.print("Stock: ");
+                int stock = sc.nextInt();
+
+                if (price < 0 || stock < 0) {
+                    System.out.println("Invalid value!");
+                } else {
+                    list.add(new Product(name, price, stock));
+                    System.out.println("Added!");
+
+                    
+
+                    
+                }
+            }
+
+
+            
+        } 
     }
 }
