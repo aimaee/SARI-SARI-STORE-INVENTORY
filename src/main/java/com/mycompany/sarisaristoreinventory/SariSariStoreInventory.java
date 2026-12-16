@@ -6,7 +6,7 @@ package com.mycompany.sarisaristoreinventory;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-class Product {
+static class Product {
 
     String name;
     double price;
